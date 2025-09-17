@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Glam</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="JBP.css">
+</head>
+
+<body>
+  <h1>Glam</h1>
+
+  <h2>Shop now Order and delivery Tanzania Dar es Salaam.</h2>
+  
+  <h3>OUR PRODUCTS</h3>
+  
+  <div id="products"></div> 
+
+  <!-- Button centered -->
+  <div class="btn-container">
+    <button id="buyBtn">Buy Selected Products</button>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h4>Checkout</h4>
+      
+      <div class="order-summary">
+        <h4>Order Summary</h4>
+        <div id="selectedItemsList"></div>
+        <p id="modalTotalPrice" class="total-price"></p>
+      </div>
+
+      <form id="checkoutForm">
+        <!-- Full name -->
+        <div class="form-group">
+          <label>Full name *</label>
+          <input type="text" id="modalName" placeholder="Enter your name" required>
+        </div>
+
+        <!-- Phone number -->
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="text" id="modalPhone" placeholder="255XXXXXXXXX" required>
+        </div>
+
+        <!-- Location -->
+        <div class="form-group">
+          <label>Delivery Location *</label>
+          <input type="text" id="modalLocation" placeholder="Enter your area in Dar es Salaam" required>
+        </div>
+
+        <!-- Payment -->
+        <div class="form-group">
+          <label>Payment Method *</label>
+          <select id="modalPayment" required>
+            <option value="CashTZS">Cash (TZS)</option>
+            <!-- Uncomment more options later if needed -->
+            <!-- <option value="crypto">Crypto</option> -->
+            <!-- <option value="mpesa">M-Pesa</option> -->
+            <!-- <option value="tigo_pesa">Tigo Pesa</option> -->
+          </select>
+        </div>
+
+        <!-- Confirm Purchase Button - ADDED HERE -->
+        <button type="submit" class="confirm-purchase-btn">Confirm Purchase</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Product Modal - MOVED HERE, OUTSIDE of checkoutModal -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close-product-modal">&times;</span>
+      <h4 id="modalProdName"></h4>
+      <img id="modalImage">
+      <p id="modalDesc"></p>
+      <p><strong>Price:</strong> <span id="modalPrice"></span> TZS</p>
+
+      <div class="qty-controls">
+        <button id="modalQtyMinus">-</button>
+        <input id="modalQty" type="number">
+        <button id="modalQtyPlus">+</button>
+      </div>
+
+      <p><strong>Total:</strong> <span id="modalTotal"></span> TZS</p>
+    </div>
+  </div>
+
+  <!-- Confirmation -->
+  <div id="confirmation" style="display:none;">
+    <h2>
+      Thank you for your purchase!<br>
+      Your order has been placed successfully.
+    </h2>
+  </div>
+
+  <script src="JBP2.js" defer></script>
+</body>
+</html>
